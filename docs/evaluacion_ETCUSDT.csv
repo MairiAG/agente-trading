@@ -1,0 +1,3 @@
+symbol,estrategia,retorno_neto,max_drawdown,win_rate,operaciones,latencia_media_ms,acciones_rechazadas
+ETCUSDT,modelo_sin_LLM,-0.1254436364851994,0.1977386369141665,0.5,52,84.85404837051495,0
+ETCUSDT,comprar_y_mantener,-0.45660377358490567,0.4503510531594784,no definido (1 operación abierta-cerrada),2,0,0

@@ -1,0 +1,3 @@
+symbol,estrategia,retorno_neto,max_drawdown,win_rate,operaciones,latencia_media_ms,acciones_rechazadas
+SOLUSDT,modelo_sin_LLM,0.20968172590100065,0.10539474174429252,0.47058823529411764,68,80.59184743253977,0
+SOLUSDT,comprar_y_mantener,-0.4070736269341949,0.4360569837890946,no definido (1 operación abierta-cerrada),2,0,0

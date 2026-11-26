@@ -1,0 +1,12 @@
+{
+  "source": "MEXC spot /api/v3/klines (p\u00fablico)",
+  "symbol": "XRPUSDT",
+  "interval": "1d",
+  "downloaded_utc": "2026-11-25T20:21:20Z",
+  "n_rows": 1999,
+  "first": 1622851200000,
+  "last": 1795478400000,
+  "gaps_detected": 0,
+  "tz": "UTC (velas diarias 00:00 UTC)",
+  "adjustments": "ninguno (cripto, sin dividendos/splits); sin relleno de huecos"
+}

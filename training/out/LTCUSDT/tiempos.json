@@ -1,0 +1,7 @@
+{
+  "tf": "2.21.0",
+  "python": "3.13.16",
+  "device": "/physical_device:GPU:0",
+  "seed_principal": 42,
+  "tiempo_total_s": 170.0
+}

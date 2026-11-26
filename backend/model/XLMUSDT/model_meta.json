@@ -1,0 +1,38 @@
+{
+  "model_version": "mlp-16n-20261126",
+  "feature_version": "1",
+  "n_features": 22,
+  "activations": [
+    "relu",
+    "relu",
+    "linear"
+  ],
+  "delta": 0.001,
+  "dev_only": false,
+  "config": {
+    "neurons": 16,
+    "lr": 0.001
+  },
+  "partitions": {
+    "TR": [
+      "2021-06-26",
+      "2025-04-09",
+      1384
+    ],
+    "VA": [
+      "2025-04-10",
+      "2026-01-31",
+      297
+    ],
+    "TE": [
+      "2026-02-01",
+      "2026-11-24",
+      297
+    ]
+  },
+  "tf_version": "2.21.0",
+  "python": "3.13.16",
+  "device": "/physical_device:GPU:0",
+  "t4_in_smi": true,
+  "asset_csv": "XLMUSDT_1d.csv"
+}

@@ -1,0 +1,69 @@
+{
+  "valid": [
+    {
+      "symbol": "BTCUSDT",
+      "n_rows": 1999
+    },
+    {
+      "symbol": "ETHUSDT",
+      "n_rows": 1999
+    },
+    {
+      "symbol": "BNBUSDT",
+      "n_rows": 1999
+    },
+    {
+      "symbol": "XRPUSDT",
+      "n_rows": 1999
+    },
+    {
+      "symbol": "SOLUSDT",
+      "n_rows": 1999
+    },
+    {
+      "symbol": "ADAUSDT",
+      "n_rows": 1999
+    },
+    {
+      "symbol": "DOGEUSDT",
+      "n_rows": 1999
+    },
+    {
+      "symbol": "TRXUSDT",
+      "n_rows": 1999
+    },
+    {
+      "symbol": "LTCUSDT",
+      "n_rows": 1999
+    },
+    {
+      "symbol": "LINKUSDT",
+      "n_rows": 1999
+    },
+    {
+      "symbol": "DOTUSDT",
+      "n_rows": 1999
+    },
+    {
+      "symbol": "AVAXUSDT",
+      "n_rows": 1917
+    },
+    {
+      "symbol": "ATOMUSDT",
+      "n_rows": 1999
+    },
+    {
+      "symbol": "BCHUSDT",
+      "n_rows": 1999
+    },
+    {
+      "symbol": "ETCUSDT",
+      "n_rows": 1999
+    },
+    {
+      "symbol": "XLMUSDT",
+      "n_rows": 1999
+    }
+  ],
+  "discarded": {}
+}

@@ -1,0 +1,4 @@
+estrategia,retorno_neto,max_drawdown,win_rate,operaciones,latencia_media_ms,acciones_rechazadas
+modelo_sin_LLM,-0.06097689280000018,0.0830223310922818,0.5,12,74.41649280610632,0
+agente_LLM,-0.2096219363459999,0.259547781478624,0.0,5,10132.345705616231,45
+comprar_y_mantener,-0.22017152359206693,0.27185180900778955,no definido (1 operación abierta-cerrada),2,0,0
